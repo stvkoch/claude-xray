@@ -1973,6 +1973,7 @@ class XRay(App):
 
     def __init__(self, args):
         super().__init__()
+        self.animation_level = "none"  # live table updates must not restart 60 FPS transitions
         self.args = args
         self.session, self.follow, self.paused, self._sig = None, False, False, None
         self.rows = {}   # row key -> payload for the detail dialogs
@@ -2235,7 +2236,7 @@ class XRay(App):
                len(s.skill_calls), len(s.skills_added), sum(map(len, s.skill_reads.values())),
                len(s.feed),
                (newest[0], newest[2], newest[4], newest[6]) if newest else None,
-               len(s.results), len(s.main_out), len(s.prompt_ts), s.context, s.out_tokens)
+               len(s.results), len(s.main_out), len(s.prompt_ts))
         if sig == self._sig:
             return
         self._sig = sig
