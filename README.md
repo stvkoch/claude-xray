@@ -1,3 +1,6 @@
+<img height="500" alt="image" src="https://github.com/user-attachments/assets/ce77ddb6-b753-4433-a2b7-0d16ad2a3877" />
+<img height="500" alt="image" src="https://github.com/user-attachments/assets/eb158389-a43a-409f-b710-8df6cbdefca3" />
+
 <p align="center">
   <img src="assets/logo.svg" alt="agent-xray" width="440">
 </p>
@@ -41,8 +44,7 @@ uvx --from git+https://github.com/stvkoch/claude-xray claude-xray
 ```
 
 Update with `uv tool upgrade claude-xray`, remove with `uv tool uninstall claude-xray`. `pipx install git+https://github.com/stvkoch/claude-xray` works too. Requires Python 3.10+ (uv fetches one if needed).
-<img height="500" alt="image" src="https://github.com/user-attachments/assets/ce77ddb6-b753-4433-a2b7-0d16ad2a3877" />
-<img height="500" alt="image" src="https://github.com/user-attachments/assets/eb158389-a43a-409f-b710-8df6cbdefca3" />
+
 
 
 ## Usage
