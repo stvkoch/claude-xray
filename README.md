@@ -1,5 +1,4 @@
 <img height="500" alt="image" src="https://github.com/user-attachments/assets/ce77ddb6-b753-4433-a2b7-0d16ad2a3877" />
-<img height="500" alt="image" src="https://github.com/user-attachments/assets/eb158389-a43a-409f-b710-8df6cbdefca3" />
 
 <p align="center">
   <img src="assets/logo.svg" alt="agent-xray" width="440">
@@ -30,6 +29,10 @@ and shows, refreshing every second:
 It is read-only: it never writes to Claude's files.
 
 ## Install
+
+<img height="500" alt="image" src="https://github.com/user-attachments/assets/ce77ddb6-b753-4433-a2b7-0d16ad2a3877" />
+<img height="500" alt="image" src="https://github.com/user-attachments/assets/eb158389-a43a-409f-b710-8df6cbdefca3" />
+
 
 Needs [uv](https://docs.astral.sh/uv/) (`brew install uv` or `curl -LsSf https://astral.sh/uv/install.sh | sh`):
 
