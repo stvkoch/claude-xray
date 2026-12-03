@@ -41,10 +41,8 @@ uvx --from git+https://github.com/stvkoch/claude-xray claude-xray
 ```
 
 Update with `uv tool upgrade claude-xray`, remove with `uv tool uninstall claude-xray`. `pipx install git+https://github.com/stvkoch/claude-xray` works too. Requires Python 3.10+ (uv fetches one if needed).
-
-<img height="500" alt="image" src="https://github.com/user-attachments/assets/0a627e65-aa92-4691-96d9-4fbfcc9f94c9" />
+<img height="500" alt="image" src="https://github.com/user-attachments/assets/ce77ddb6-b753-4433-a2b7-0d16ad2a3877" />
 <img height="500" alt="image" src="https://github.com/user-attachments/assets/eb158389-a43a-409f-b710-8df6cbdefca3" />
-<img height="500" alt="image" src="https://github.com/user-attachments/assets/3799e1ab-b115-4a93-a224-4320f72fd7b5" />
 
 
 ## Usage
